@@ -84,19 +84,18 @@
 <div class="wrap page-head"><p class="crumbs"><a href="/">Home</a> / Free quote</p><h1>Free pressure washing quote in Volusia County</h1></div>
 <section style="padding-top:16px"><div class="wrap"><div class="two-col quote-cols"><div>
 <p class="lede">Tell us what needs cleaning and your city. We send it to one local pressure washing company, and they get back to you with a price. Free, no obligation.</p>
-<!-- FormSubmit. Hidden fields: _subject, _next (thank-you page), _template, _captcha=false (honeypot _honey does the spam filtering), honeypot _honey. Do not change the action address until the owner has activated it. -->
-<form class="form" action="https://formsubmit.co/kevingoncalo@gmail.com" method="POST">
-<input type="hidden" name="_subject" value="New pressure washing quote request - Volusia">
-<input type="hidden" name="_next" value="https://pressurewashingvolusia.com/thank-you.html">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_captcha" value="false">
-<input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+<!-- Web3Forms. Hidden fields: access_key (public), subject, redirect (thank-you page). Honeypot: botcheck checkbox, hidden. -->
+<form class="form" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="e9a010e3-7beb-401a-b77e-160339d994a9">
+<input type="hidden" name="subject" value="New pressure washing quote request - Volusia">
+<input type="hidden" name="redirect" value="https://pressurewashingvolusia.com/thank-you.html">
+<input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
 <div class="row2">
 <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
 <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
 </div>
 <div class="field"><label for="city">City</label><select id="city" name="city" required><option value="">Choose one</option><option value="Deltona">Deltona</option><option value="DeLand">DeLand</option><option value="Daytona Beach">Daytona Beach</option><option value="Port Orange">Port Orange</option><option value="Ormond Beach">Ormond Beach</option><option value="New Smyrna Beach">New Smyrna Beach</option><option value="Orange City">Orange City</option><option value="DeBary">DeBary</option><option value="Edgewater">Edgewater</option><option value="Other Volusia">Other, in Volusia County</option></select></div>
-<fieldset class="field"><legend>What needs cleaning</legend><div class="checks"><label><input type="checkbox" name="service[]" value="House washing"> House washing</label><label><input type="checkbox" name="service[]" value="Roof cleaning and soft washing"> Roof cleaning</label><label><input type="checkbox" name="service[]" value="Driveway and concrete cleaning"> Driveway</label><label><input type="checkbox" name="service[]" value="Commercial pressure washing"> Commercial pressure washing</label></div></fieldset>
+<fieldset class="field"><legend>What needs cleaning</legend><div class="checks"><label><input type="checkbox" name="service" value="House washing"> House washing</label><label><input type="checkbox" name="service" value="Roof cleaning and soft washing"> Roof cleaning</label><label><input type="checkbox" name="service" value="Driveway and concrete cleaning"> Driveway</label><label><input type="checkbox" name="service" value="Commercial pressure washing"> Commercial pressure washing</label></div></fieldset>
 <div class="field"><label for="email">Email <span class="hint">optional</span></label><input id="email" name="email" type="email" autocomplete="email"></div>
 <div class="field"><label for="street">Street or ZIP <span class="hint">optional</span>. <span class="hint">Helps the company know if you're in their area</span></label><input id="street" name="street" autocomplete="street-address"></div>
 <div class="field"><label for="notes">Details <span class="hint">optional: size, stains, HOA deadline, gate code, anything odd</span></label><textarea id="notes" name="notes"></textarea></div>
