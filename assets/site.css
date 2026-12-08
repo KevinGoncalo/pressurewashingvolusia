@@ -37,7 +37,7 @@ a:hover{color:var(--accent-press)}
 .i{width:18px;height:18px;stroke:currentColor;stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
 
 /* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 20px;border-radius:10px;font:500 16px/1 inherit;font-family:inherit;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:background-color .15s var(--ease),border-color .15s var(--ease),transform .12s var(--ease)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 20px;border-radius:10px;font-family:inherit;font-size:16px;font-weight:500;line-height:1;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:background-color .15s var(--ease),border-color .15s var(--ease),transform .12s var(--ease)}
 .btn:active{transform:scale(.98)}
 .btn-primary{background:var(--accent);color:#fff}
 .btn-primary:hover{background:var(--accent-press);color:#fff}
@@ -236,3 +236,57 @@ table.cmp tbody tr:last-child th,table.cmp tbody tr:last-child td{border-bottom:
 .cta .trust-more{margin:8px 0 0;font-size:14px}
 .cta .trust-more a{color:#fff}
 @media (min-width:520px){.cta .trust ul{grid-template-columns:1fr 1fr}}
+
+/* design fixes (Dec 8, 2026) */
+.head-actions{margin-top:20px}
+@media (min-width:860px){.head-actions{margin-top:28px}}
+.page-head h1{max-width:32ch}
+.header-call{min-height:44px}
+@media (max-width:859px){
+  .site-header .brand{font-size:16px;gap:8px}
+  .site-header .brand-mark{width:24px;height:24px}
+  .header-call{padding:0 12px;gap:6px;font-size:14px}
+}
+.callbar{padding-bottom:calc(12px + env(safe-area-inset-bottom,0px))}
+@media (max-width:859px){body{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}}
+@media (max-width:859px){.hero-art{display:none}}
+.trust-line{font-size:14px;line-height:22px;color:var(--text2);margin:16px 0 0}
+.trust-line + .fine{margin-top:8px}
+.faq summary{min-height:44px;align-items:center;margin:-16px 0;padding:16px 0}
+.site-footer .foot-phone{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:500}
+@media (max-width:519px){.submit-btn{width:100%}}
+.callbar .btn{white-space:nowrap}
+@media (max-width:380px){.callbar .btn{padding:0 8px;gap:6px;font-size:14px}.header-call{font-size:13px}}
+.header-call{white-space:nowrap}
+@media (max-width:859px){
+
+  .site-header .wrap{gap:12px}
+}
+@media (max-width:359px){.site-header .brand-mark{display:none}}
+@media (max-width:859px){.site-header .brand{max-width:none;white-space:normal}}
+
+/* quote page: the "Rather call?" box goes above the form on small screens */
+@media (max-width:959px){.quote-cols{display:flex;flex-direction:column}.quote-cols .call-box{order:-1}}
+
+@media (max-width:480px){
+  .hero{padding-top:24px;padding-bottom:32px}
+  .hero h1{font-size:32px;margin-bottom:12px}
+  .hero .lede{font-size:17px;line-height:26px;margin-bottom:20px}
+}
+@media (max-width:859px){
+  .site-header .wrap{height:56px}
+  .site-header .brand{font-size:15px;line-height:1.15}
+}
+@media (max-width:420px){.site-header .brand{max-width:128px}}
+
+.hero .actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hero .actions .btn{width:100%;padding:0 10px;white-space:nowrap}
+@media (max-width:380px){.hero .actions .btn{font-size:15px;gap:6px}}
+@media (max-width:344px){.hero .actions{grid-template-columns:1fr}}
+
+@media (max-width:420px){
+  .site-header .brand{max-width:none;font-size:14px}
+  .site-header .brand-mark{width:20px;height:20px}
+  .site-header .wrap{gap:8px}
+  .header-call{padding:0 10px;font-size:13px}
+}
