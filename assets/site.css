@@ -290,3 +290,82 @@ table.cmp tbody tr:last-child th,table.cmp tbody tr:last-child td{border-bottom:
   .site-header .wrap{gap:8px}
   .header-call{padding:0 10px;font-size:13px}
 }
+
+/* visual upgrade (Dec 9, 2026): photo hero, photo service cards, step rail, area cards */
+.brand-mark{background:var(--accent)}
+.brand-mark::after{background:#e8f3f1;top:11px;height:7px}
+.site-header{background:rgba(247,244,238,.94);backdrop-filter:saturate(1.2) blur(8px)}
+
+.hero{padding:24px 0 40px}
+.hero .wrap{gap:28px}
+.hero-art{display:block;position:relative;margin:0;border-radius:16px;overflow:hidden;background:#cfd8dc;box-shadow:0 12px 32px rgba(31,27,22,.12)}
+.hero-art img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:62% 50%}
+.hero-note{position:absolute;left:12px;right:12px;bottom:12px;display:grid;gap:2px;padding:14px 16px;border-radius:12px;background:rgba(253,251,247,.96);color:var(--text);font-size:14px;line-height:20px;box-shadow:0 4px 16px rgba(31,27,22,.12)}
+.hero-note b{font-weight:600;font-size:15px}
+.hero-note span{color:var(--text2)}
+.photo-tag{position:absolute;top:12px;right:12px;padding:4px 8px;border-radius:6px;background:rgba(31,27,22,.55);color:#fff;font-size:12px;line-height:16px}
+@media (max-width:859px){.hero-art{display:block}.hero .wrap>div{order:1}.hero .wrap>.hero-art{order:2}}
+@media (min-width:860px){
+  .hero{padding:64px 0 88px}
+  .hero .wrap{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px}
+  .hero-art img{aspect-ratio:4/3.4;object-position:68% 50%}
+  .hero-note{left:20px;right:20px;bottom:20px;padding:16px 20px}
+}
+.trust-line{padding-top:16px;border-top:1px solid var(--line)}
+
+/* steps: numbered rail */
+.steps li{position:relative;padding:24px}
+.steps li::before{width:36px;height:36px;border-radius:50%;background:var(--accent);color:#fff;font-size:16px;margin-bottom:16px}
+.steps h3{font-size:19px}
+@media (min-width:860px){
+  .steps li:not(:last-child)::after{content:"";position:absolute;top:42px;left:calc(24px + 48px);right:-16px;height:1px;background:var(--line)}
+}
+
+/* service photo cards */
+.svc-photos{display:grid;gap:16px}
+.svc-card{display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--text);box-shadow:0 1px 2px rgba(31,27,22,.05);transition:border-color .15s var(--ease),box-shadow .15s var(--ease)}
+.svc-card:hover{border-color:rgba(11,107,97,.45);box-shadow:0 8px 24px rgba(31,27,22,.08);color:var(--text)}
+.svc-card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.svc-body{display:flex;flex-direction:column;gap:4px;padding:20px;flex:1}
+.svc-body h3{margin:0;font-size:19px}
+.svc-body p{margin:0;color:var(--text2);font-size:15px}
+.svc-body .more{display:inline-flex;align-items:center;gap:6px;margin-top:auto;padding-top:12px;color:var(--accent-ink);font-weight:500;font-size:15px}
+.svc-card:hover .more .i{transform:translateX(2px)}
+.svc-card .more .i{transition:transform .15s var(--ease)}
+.svc-wide{align-items:center}
+@media (min-width:700px){.svc-photos{grid-template-columns:repeat(3,1fr)}.svc-wide{grid-column:1/-1}}
+@media (min-width:860px){.svc-photos{gap:20px}}
+
+/* area cards (home page) */
+.area-grid{border-top:0;gap:12px}
+.area-grid .area{flex-direction:column;gap:4px;padding:20px;border:1px solid var(--line);border-radius:12px;background:var(--card);transition:border-color .15s var(--ease),background-color .15s var(--ease)}
+.area-grid .area:hover{background:var(--card);border-color:rgba(11,107,97,.45)}
+.area-grid .area b{font-size:18px;font-weight:600}
+.area-grid .area span{text-align:left;font-size:14px;line-height:20px}
+@media (min-width:700px){.area-grid{grid-template-columns:repeat(3,1fr);column-gap:16px;row-gap:16px}}
+
+.cta{background:#1f2d2a}
+@media (max-width:859px){
+  .hero .wrap>.hero-art{order:0}.hero .wrap>div{order:1}
+  .hero-art img{aspect-ratio:16/9}
+  .hero-note{display:none}
+}
+@media (min-width:860px){
+  .hero{padding:72px 0 104px}
+  .hero-art img{aspect-ratio:1/1}
+}
+
+/* polish pass 2 (Dec 9, 2026) */
+@media (max-width:859px){
+  .hero .wrap>div{order:0}.hero .wrap>.hero-art{order:1}
+  body.home .callbar{transform:translateY(110%);visibility:hidden;transition:transform .25s var(--ease),visibility 0s linear .25s}
+  body.home.past-hero .callbar{transform:none;visibility:visible;transition:transform .25s var(--ease)}
+  .header-call{border-radius:22px;padding:0 16px}
+}
+.facts .fact{background:transparent;border:0;border-radius:0;padding:0}
+@media (min-width:860px){.facts{gap:40px}.facts .fact{border-top:2px solid var(--accent);padding-top:20px}}
+@media (max-width:859px){.facts .fact{border-top:1px solid var(--line);padding-top:16px}}
+.area-quote{background:var(--raised)}
+.sec-alt .area-quote{background:var(--raised)}
+.area-quote b{color:var(--accent-ink)}
+.area-quote b::after{content:" \2192"}
